@@ -1,0 +1,75 @@
+Cross-section countries with all eight indicators: 137
+
+Q1 index values and world ranks (out of 137):
+         I1     I2     I3  rI1  rI2  rI3
+iso3                                    
+TZA   0.488  0.332  0.540  127  131  118
+KHM   0.646  0.582  0.667  106  106   92
+NPL   0.584  0.525  0.533  114  113  119
+BWA   0.633  0.572  0.633  108  109  101
+BEL   0.939  0.937  0.866   14   13   20
+PAK   0.548  0.457  0.497  116  117  128
+Focus country TZA: rank I1 = 127, I2 = 131, I3 = 118
+Mean absolute rank change, my six: I1->I2 = 1.3, I1->I3 = 8.8
+Mean absolute rank change, all 137: I1->I2 = 2.5, I1->I3 = 4.4
+Goalpost scores of my six countries:
+      gdppc_ppp  life_exp   u5mr  ter_gross  internet  lfp_female
+iso3                                                             
+TZA       0.546     0.726  0.815      0.040     0.312       0.803
+KHM       0.642     0.782  0.908      0.214     0.685       0.773
+NPL       0.592     0.779  0.874      0.213     0.463       0.274
+BWA       0.785     0.758  0.833      0.214     0.575       0.635
+BEL       0.974     0.958  0.982      0.821     0.958       0.500
+PAK       0.605     0.735  0.720      0.109     0.573       0.240
+
+Q2 Spearman correlation matrix (ordered):
+            u5mr  fertility  lfp_female  urban  ter_gross  life_exp  gdppc_ppp  internet
+u5mr        1.00       0.83       -0.06  -0.61      -0.79     -0.88      -0.85     -0.79
+fertility   0.83       1.00       -0.07  -0.52      -0.76     -0.77      -0.77     -0.70
+lfp_female -0.06      -0.07        1.00   0.00       0.01     -0.01       0.13      0.03
+urban      -0.61      -0.52        0.00   1.00       0.63      0.71       0.68      0.73
+ter_gross  -0.79      -0.76        0.01   0.63       1.00      0.77       0.76      0.72
+life_exp   -0.88      -0.77       -0.01   0.71       0.77      1.00       0.86      0.81
+gdppc_ppp  -0.85      -0.77        0.13   0.68       0.76      0.86       1.00      0.86
+internet   -0.79      -0.70        0.03   0.73       0.72      0.81       0.86      1.00
+Mean |rho| with the other seven indicators:
+lfp_female    0.044
+urban         0.555
+fertility     0.630
+ter_gross     0.636
+internet      0.664
+life_exp      0.687
+u5mr          0.688
+gdppc_ppp     0.700
+Least correlated indicator: lfp_female
+
+Panel countries with gdppc in all 73 years: 141
+
+Q3 base year = 1961
+Q3 average annual growth of GDP pc TZA 1950-2022 = 2.10% per year
+Q3 GDP pc TZA: 1950 = 676, 1961 = 703, min = 676 (1950), 2022 = 3057
+Q3 last years, log GDP pc / centred MA(5) / HP trend:
+      log_gdppc     MA5      HP
+year                           
+2014     7.7983  7.7954  7.7946
+2015     7.8264  7.8287  7.8314
+2016     7.8604  7.8624  7.8662
+2017     7.8947  7.8969  7.8992
+2018     7.9321  7.9294  7.9309
+2019     7.9706  7.9591  7.9613
+2020     7.9890  7.9852  7.9908
+2021     8.0091     NaN  8.0197
+2022     8.0253     NaN  8.0484
+
+Q4 doubling years (first year GDP pc >= 2 x 1950 value):
+  TZA: 1950 = 676, doubling year = 2003
+  KHM: 1950 = 768, doubling year = 1985
+  NPL: 1950 = 802, doubling year = 1999
+  BWA: 1950 = 489, doubling year = 1971
+  BEL: 1950 = 8706, doubling year = 1971
+  PAK: 1950 = 1025, doubling year = 1983
+
+Q4 SD of log GDP pc, my six (ddof=1): 1950 = 1.04, 2022 = 1.07
+Q4 SD of log GDP pc, all 141 (ddof=1): 1950 = 0.94, 2022 = 1.27
+   (population SD, ddof=0, my six: 1950 = 0.95, 2022 = 0.97)
+   my six: min SD = 1.04 (1952), max SD = 1.28 (1997)
